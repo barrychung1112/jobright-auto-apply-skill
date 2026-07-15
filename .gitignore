@@ -1,0 +1,28 @@
+# Private user configuration and state
+.codex/
+.playwright-cli/
+.env
+.env.*
+browser-profiles/
+playwright/.auth/
+storage-state*.json
+jobright-auto-apply.json
+jobright-user-preferences.json
+jobright-resume-customization-preferences.json
+
+# Application artifacts
+job_application_tracker.xlsx
+*.xlsx
+*.xls
+*.pdf
+*.har
+*.zip
+tmp/
+output/
+outputs/
+
+# Runtime files
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

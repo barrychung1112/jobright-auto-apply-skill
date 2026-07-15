@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "work_authorized": null,
+  "sponsorship_now": null,
+  "sponsorship_future": null,
+  "salary_expectation_usd": null,
+  "gpa": null,
+  "assessment_language_preference": null,
+  "location_preferences": [],
+  "distance_relocation_commute_willing": null,
+  "demographic_disclosure_policy": "prefer_not_to_answer_unless_profile_has_value",
+  "source_default": "Jobright"
+}

@@ -1,0 +1,14 @@
+{
+  "tracker": {
+    "base": "home",
+    "path": "Documents/job_application_tracker.xlsx"
+  },
+  "resume_customization_preferences": {
+    "base": "workspace",
+    "path": ".codex/jobright-resume-customization-preferences.json"
+  },
+  "user_preferences": {
+    "base": "workspace",
+    "path": ".codex/jobright-user-preferences.json"
+  }
+}

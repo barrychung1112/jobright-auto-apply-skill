@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jobright Auto Apply"
+  short_description: "Apply with local preferences, dedupe, and email proof"
+  default_prompt: "Use $jobright-auto-apply to process my authorized Jobright queue with my local preferences and tracker, then pause only for material unknowns or blockers."
